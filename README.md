@@ -1,59 +1,148 @@
-# TaskmanAngularValerioBottari
+# TaskMaster - Piattaforma di Gestione Progetti in Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.4.
+## Introduzione
 
-## Development server
+**TaskMaster** è un'applicazione web sviluppata con **Angular 17** che consente agli utenti di gestire progetti e attività in modo efficiente. L'applicazione integra tutti i concetti fondamentali di Angular ed è strutturata seguendo le migliori pratiche di sviluppo.
 
-To start a local development server, run:
+## Struttura del Progetto
 
-```bash
-ng serve
+Il progetto è organizzato in moduli funzionali, ciascuno dedicato a una specifica area dell'applicazione:
+
+- **Core Module**: Contiene servizi essenziali come l'autenticazione e l'HTTP.
+- **Shared Module**: Include componenti, direttive e pipe riutilizzabili.
+- **Features Module**: Contiene i moduli funzionali dell'applicazione (progetti, task, dashboard, ecc.).
+- **Auth Module**: Gestisce l'autenticazione e l'autorizzazione.
+
+## Architettura dell'Applicazione
+
+```
+src/
+├── app/
+│   ├── core/               // Servizi core e funzionalità essenziali
+│   │   ├── auth/
+│   │   ├── http/
+│   │   ├── guards/
+│   │   └── services/
+│   ├── shared/             // Componenti condivisi
+│   │   ├── components/
+│   │   ├── directives/
+│   │   └── pipes/
+│   ├── features/           // Moduli funzionali
+│   │   ├── dashboard/
+│   │   ├── projects/
+│   │   ├── tasks/
+│   │   └── user-profile/
+│   ├── app-routing.module.ts
+│   ├── app.component.ts
+│   └── app.module.ts
+├── assets/
+└── environments/
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Implementazione delle Funzionalità
 
-## Code scaffolding
+### 1. Autenticazione e Autorizzazione
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Registrazione e login utenti
+- JWT (JSON Web Token) per la gestione delle sessioni
+- Guards di autenticazione per proteggere le rotte
+- Interceptor HTTP per aggiungere token alle richieste
 
-```bash
-ng generate component component-name
-```
+### 2. Gestione Progetti
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- CRUD completo per i progetti (creazione, lettura, aggiornamento, eliminazione)
+- Categorizzazione dei progetti
+- Dashboard con statistiche sui progetti
+- Condivisione dei progetti con altri utenti
 
-```bash
-ng generate --help
-```
+### 3. Gestione Task
 
-## Building
+- Creazione e gestione dei task all'interno dei progetti
+- Stati dei task (da fare, in corso, completati)
+- Prioritizzazione dei task
+- Filtri e ricerca avanzata
 
-To build the project run:
+### 4. UI e UX
 
-```bash
-ng build
-```
+- Design responsive con Angular Material
+- Tema personalizzabile (chiaro/scuro)
+- Animazioni di transizione tra le viste
+- Feedback visivi per le azioni dell'utente
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Tecnologie e Concetti Angular Utilizzati
 
-## Running unit tests
+### TypeScript
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+- Interfacce per modelli di dati (Project, Task, User)
+- Tipi personalizzati
+- Enumerazioni per stati e categorie
 
-```bash
-ng test
-```
+### Componenti
 
-## Running end-to-end tests
+- Smart/Container components per la logica
+- Presentational components per l'UI
+- OnPush change detection strategy
+- Lifecycle hooks
 
-For end-to-end (e2e) testing, run:
+### Direttive
 
-```bash
-ng e2e
-```
+- Direttive strutturali personalizzate
+- Direttive di attributo per funzionalità UI
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### Servizi e Dependency Injection
 
-## Additional Resources
+- Servizi per l'accesso ai dati
+- Servizio di notifica
+- Servizio di stato dell'applicazione
+- Providers con scope appropriato
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Routing
+
+- Routing modulare
+- Route guards
+- Lazy loading dei moduli
+- Risoluzione dei dati prima del rendering
+
+### Forms
+
+- Reactive forms per input complessi
+- Validatori personalizzati
+- Form arrays per collezioni dinamiche
+
+### HTTP Client
+
+- Servizi di API
+- Interceptors per token e gestione errori
+- Retry automatico per richieste fallite
+- Caching delle risposte
+
+### Moduli
+
+- Feature modules
+- Shared module
+- Lazy loading
+
+### Pipe
+
+- Pipe personalizzate per formattazione
+- Pure e impure pipes
+
+### Ottimizzazione
+
+- Lazy loading
+- OnPush change detection
+- Memory leak prevention
+- Assets ottimizzati
+
+## Flusso dell'Applicazione
+
+1. L'utente accede alla landing page e può registrarsi o accedere.
+2. Dopo l'accesso, viene mostrata la dashboard con i progetti e le statistiche.
+3. L'utente può creare nuovi progetti, aggiungere task e gestirli.
+4. Le modifiche vengono sincronizzate con il backend tramite API REST.
+5. L'utente può personalizzare il proprio profilo e le impostazioni dell'app.
+
+---
+
+**Realizzato da Valerio Bottari**
+# taskman
