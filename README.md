@@ -1,10 +1,10 @@
 # 🗂️ TaskMaster - Gestione Progetti e Task in Angular
 
-![GitHub repo size](https://img.shields.io/github/repo-size/imvalez/taskmaster-angular)
-![GitHub last commit](https://img.shields.io/github/last-commit/imvalez/taskmaster-angular)
-![GitHub issues](https://img.shields.io/github/issues/imvalez/taskmaster-angular)
-![GitHub stars](https://img.shields.io/github/stars/imvalez/taskmaster-angular?style=social)
-![License](https://img.shields.io/github/license/imvalez/taskmaster-angular)
+![GitHub repo size](https://img.shields.io/github/repo-size/imvalez/taskmaster-angular_valeriob)
+![GitHub last commit](https://img.shields.io/github/last-commit/imvalez/taskmaster-angular_valeriob)
+![GitHub issues](https://img.shields.io/github/issues/imvalez/taskmaster-angular_valeriob)
+![GitHub stars](https://img.shields.io/github/stars/imvalez/taskmaster-angular_valeriob?style=social)
+![License](https://img.shields.io/github/license/imvalez/taskmaster-angular_valeriob)
 
 ---
 
@@ -84,7 +84,6 @@ sh
 Copia codice
 ng serve
 Apri il browser su http://localhost:4200.
-```
 
 👨‍💻 Autore
 Valerio Bottari
