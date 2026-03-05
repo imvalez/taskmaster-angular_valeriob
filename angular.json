@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "taskman_angular_valerio_bottari": {
+    "taskmaster_angular": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -17,7 +17,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/taskman_angular_valerio_bottari",
+            "outputPath": "dist/taskmaster_angular",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -64,10 +64,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "taskman_angular_valerio_bottari:build:production"
+                "buildTarget": "taskmaster_angular:build:production"
             },
             "development": {
-              "buildTarget": "taskman_angular_valerio_bottari:build:development"
+                "buildTarget": "taskmaster_angular:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -98,5 +98,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }

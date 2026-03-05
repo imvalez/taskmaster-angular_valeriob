@@ -1,12 +1,16 @@
 {
-  "name": "taskman-angular-valerio-bottari",
-  "version": "0.0.0",
+  "name": "taskmaster-angular",
+  "version": "1.0.0",
+  "description": "Task management board built with Angular standalone components.",
+  "author": "@valbot",
+  "license": "MIT",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "test:ci": "ng test --watch=false --browsers=ChromeHeadless"
   },
   "private": true,
   "dependencies": {

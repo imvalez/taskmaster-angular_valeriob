@@ -14,16 +14,23 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'taskman_angular_valerio_bottari' title`, () => {
+  it("should have the 'TaskMaster Angular' title", () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('taskman_angular_valerio_bottari');
+    expect(app.title).toEqual('TaskMaster Angular');
   });
 
-  it('should render title', () => {
+  it('should render page title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, taskman_angular_valerio_bottari');
+    expect(compiled.querySelector('h1')?.textContent).toContain('TaskMaster Angular');
+  });
+
+  it('should render task section header', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.textContent).toContain('Tasks');
   });
 });
