@@ -5,7 +5,7 @@ It is designed as a clean portfolio project to demonstrate state management, fil
 
 ## Tech stack
 
-- Angular 19
+- Angular 20
 - TypeScript
 - SCSS
 - LocalStorage persistence
@@ -20,7 +20,7 @@ It is designed as a clean portfolio project to demonstrate state management, fil
 
 ## Requirements
 
-- Node.js 20+ (LTS recommended)
+- Node.js 20.19+, 22.12+ or 24+ (LTS recommended)
 - npm 10+
 
 ## Local development
